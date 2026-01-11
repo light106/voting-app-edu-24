@@ -1,0 +1,5 @@
+{
+  "name": "24th BCS Election App",
+  "description": "Secure mobile voting platform for the 24th BCS Education Cadre Association featuring OTP login, real-time results, and admin analytics.",
+  "requestFramePermissions": []
+}
